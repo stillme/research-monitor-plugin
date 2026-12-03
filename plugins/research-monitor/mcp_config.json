@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "research-monitor": {
+      "url": "https://api.research-monitor.com/api/v1/mcp/app"
+    }
+  }
+}

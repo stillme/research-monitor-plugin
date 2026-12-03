@@ -1,0 +1,17 @@
+{
+  "name": "research-monitor",
+  "displayName": "Research Monitor",
+  "version": "1.4.0",
+  "description": "Bring an idea, a paper or a draft and see where it sits in gut biology, cancer cell therapy or single-cell foundation models: the nearest findings, each traced to the sentence in the paper that supports it, who works in that corner, and what has moved. Then have Research Monitor keep watching it.",
+  "logo": "assets/logo.png",
+  "suggestedPrompts": [
+    "Place this idea in gut biology, tell me who works in that corner, then keep watching it: IL-15 from stressed epithelium licenses intraepithelial lymphocytes to kill enterocytes in celiac disease.",
+    "Read the paper PDF in this folder and place it against my fields, projects and watched claims.",
+    "Test the claims in my draft's abstract against single-cell foundation models and write up which are supported and which are disputed."
+  ],
+  "author": {
+    "name": "Toufic Mayassi",
+    "url": "https://research-monitor.com"
+  },
+  "homepage": "https://research-monitor.com/docs/agents"
+}

@@ -21,6 +21,18 @@ Or connect the MCP server directly:
 claude mcp add --scope user --transport http research-monitor https://api.research-monitor.com/api/v1/mcp/app
 ```
 
+## Install in Antigravity
+
+```bash
+agy plugin install https://github.com/stillme/research-monitor-plugin/tree/main/plugins/research-monitor
+```
+
+Then sign in to Research Monitor from `/mcp` (or the plugin's page under Customizations). To add only the server, with no skills:
+
+```bash
+agy mcp add research-monitor https://api.research-monitor.com/api/v1/mcp/app
+```
+
 ## Connect in Claude and ChatGPT
 
 - **Claude** (claude.ai, Desktop, mobile): add Research Monitor from the Connectors directory, or connect `https://api.research-monitor.com/api/v1/mcp/app` with OAuth sign-in.
