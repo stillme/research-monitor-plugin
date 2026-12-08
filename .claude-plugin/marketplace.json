@@ -1,7 +1,7 @@
 {
   "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
   "name": "research-monitor",
-  "description": "Findings from new research in gut biology, cancer cell therapy and single-cell foundation models, each traced to the sentence in the paper that supports it. Get a lab meeting brief for a paper or see what is moving in a field. Includes skills to read and place a local PDF paper against your fields and projects, or stress-test a draft's claims and write a dossier into your notes.",
+  "description": "Research Monitor keeps your research current from the new papers every night: what each found, traced to the sentence in the paper that supports it, and who works there. Start one of four ways: follow a field, watch an idea, run a project around your own question, or have your own papers read. Try it on three open fields: gut biology, cancer cell therapy and single-cell foundation models. Includes skills to read and place a local PDF paper against your fields and projects, or stress-test a draft's claims and write a dossier into your notes.",
   "owner": {
     "name": "Toufic Mayassi",
     "email": "contact@research-monitor.com"
@@ -9,8 +9,8 @@
   "plugins": [
     {
       "name": "research-monitor",
-      "description": "Findings from new research in gut biology, cancer cell therapy and single-cell foundation models, each traced to the sentence in the paper that supports it. Get a lab meeting brief for a paper or see what is moving in a field. Includes skills to read and place a local PDF paper against your fields and projects, or stress-test a draft's claims and write a dossier into your notes.",
-      "version": "1.4.0",
+      "description": "Research Monitor keeps your research current from the new papers every night: what each found, traced to the sentence in the paper that supports it, and who works there. Start one of four ways: follow a field, watch an idea, run a project around your own question, or have your own papers read. Try it on three open fields: gut biology, cancer cell therapy and single-cell foundation models. Includes skills to read and place a local PDF paper against your fields and projects, or stress-test a draft's claims and write a dossier into your notes.",
+      "version": "1.5.0",
       "author": {
         "name": "Toufic Mayassi",
         "email": "contact@research-monitor.com",

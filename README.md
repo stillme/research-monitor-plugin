@@ -1,6 +1,8 @@
-# Research Monitor Plugin (`v1.4.0`)
+# Research Monitor Plugin (`v1.5.0`)
 
-Official plugin and skills for [Research Monitor](https://research-monitor.com), an independent nightly literature monitor covering three maintained life-science fields:
+Official plugin and skills for [Research Monitor](https://research-monitor.com), an independent nightly literature monitor that keeps your research current. Start one of four ways: follow a field, watch an idea, run a project around your own question, or have your own papers read and the later papers on them tracked. [See the founder's own example of each](https://research-monitor.com/examples) before you set up yours.
+
+Three fields are open to every account, to try at once:
 
 - Gut biology and mucosal immunology (`gut_biology`)
 - Cancer cell therapy (`cancer_cell_therapy`)
