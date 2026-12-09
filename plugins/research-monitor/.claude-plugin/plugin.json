@@ -1,7 +1,7 @@
 {
   "name": "research-monitor",
   "displayName": "Research Monitor",
-  "version": "1.5.1",
+  "version": "1.5.2",
   "description": "Research Monitor keeps your research current from the new papers every night: what each found, traced to the sentence in the paper that supports it, and who works there. Start one of four ways: follow a field, watch an idea, run a project around your own question, or have your own papers read. Try it on three open fields: gut biology, cancer cell therapy and single-cell foundation models. Includes skills to read and place a local PDF paper against your fields and projects, or stress-test a draft's claims and write a dossier into your notes.",
   "author": {
     "name": "Toufic Mayassi",

@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "research-monitor",
-  "version": "1.5.1",
+  "version": "1.5.2",
   "description": "Research Monitor keeps your research current from the new papers every night: what each found, traced to the sentence in the paper that supports it, and who works there. Start one of four ways: follow a field, watch an idea, run a project around your own question, or have your own papers read. Try it now on three open fields: gut biology, cancer cell therapy and single-cell foundation models.",
   "author": {
     "name": "Toufic Mayassi",
@@ -40,9 +40,9 @@
         "privacyPolicyURL": "https://research-monitor.com/privacy",
         "termsOfServiceURL": "https://research-monitor.com/terms",
         "defaultPrompt": [
-          "Show me what Research Monitor does, with the field closest to my work.",
-          "What's new in single-cell foundation models this week?",
-          "Where does my research idea sit in its field?"
+          "Where does this idea sit, and which papers support or challenge it: using a gene interaction graph (pathway, GO or regulatory network) as a prior improves prediction of single-cell transcriptional responses to genetic or chemical perturbations not seen in training?",
+          "What's new this week in single-cell foundation models and perturbation prediction?",
+          "I work on CAR T cells in solid tumors. Show me this week's most relevant cancer cell therapy papers, each with what it found."
         ],
         "brandColor": "#121211",
         "composerIcon": "./assets/icon.png",
@@ -132,7 +132,7 @@
         "commerce_description": "This plugin does not sell products or process payments."
       },
       "publication": {
-        "release_notes": "Version 1.5 leads the listing with what Research Monitor is for: keeping your research current, started one of four ways (a field, an idea, a project or your own papers), with the three fields it keeps for everyone open to try at once, and new starter prompts. The server's instructions now name the four ways in and an account's own fields. Earlier in 1.4: lab_brief, a ready-to-paste lab meeting brief for a paper built from Research Monitor's stored reading with no model run, and field_changes, what is moving in a field: the ideas being challenged or changing standing and the areas gaining or losing share. Earlier in 1.3: place_paper and save_brought_paper plus the read-paper skill. Earlier in 1.2: place_idea, who_works_here, stress_test, stress_test_result, and the stress-test skill. The server answers at api.research-monitor.com."
+        "release_notes": "Version 1.5.2 gives the listing three new starter prompts, one for each of three ways in: watch an idea, follow a field, bring your own work. Version 1.5 leads the listing with what Research Monitor is for: keeping your research current, started one of four ways (a field, an idea, a project or your own papers), with the three fields it keeps for everyone open to try at once, and new starter prompts. The server's instructions now name the four ways in and an account's own fields. Earlier in 1.4: lab_brief, a ready-to-paste lab meeting brief for a paper built from Research Monitor's stored reading with no model run, and field_changes, what is moving in a field: the ideas being challenged or changing standing and the areas gaining or losing share. Earlier in 1.3: place_paper and save_brought_paper plus the read-paper skill. Earlier in 1.2: place_idea, who_works_here, stress_test, stress_test_result, and the stress-test skill. The server answers at api.research-monitor.com."
       }
     }
   }

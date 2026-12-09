@@ -1,4 +1,4 @@
-# Research Monitor Plugin (`v1.5.1`)
+# Research Monitor Plugin (`v1.5.2`)
 
 Official plugin and skills for [Research Monitor](https://research-monitor.com), an independent nightly literature monitor that keeps your research current. Start one of four ways: follow a field, watch an idea, run a project around your own question, or have your own papers read and the later papers on them tracked. [See the founder's own example of each](https://research-monitor.com/examples) before you set up yours.
 
