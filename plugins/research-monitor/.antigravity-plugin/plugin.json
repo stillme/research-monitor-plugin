@@ -5,7 +5,7 @@
   "description": "Research Monitor keeps your research current from the new papers every night: what each found, traced to the sentence in the paper that supports it, and who works there. Start one of four ways: follow a field, watch an idea, run a project around your own question, or have your own papers read. Bring an idea, a paper or a draft and see where it sits, then have it keep watching. Try it now on three open fields: gut biology, cancer cell therapy and single-cell foundation models.",
   "logo": "assets/logo.png",
   "suggestedPrompts": [
-    "Where does this idea sit, and which papers support or challenge it: using a gene interaction graph (pathway, GO or regulatory network) as a prior improves prediction of single-cell transcriptional responses to genetic or chemical perturbations not seen in training?",
+    "Which papers support or challenge this idea: a gene interaction graph as a prior improves prediction of unseen perturbations?",
     "What's new this week in single-cell foundation models and perturbation prediction?",
     "I work on CAR T cells in solid tumors. Show me this week's most relevant cancer cell therapy papers, each with what it found."
   ],

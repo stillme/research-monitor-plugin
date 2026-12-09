@@ -40,7 +40,7 @@
         "privacyPolicyURL": "https://research-monitor.com/privacy",
         "termsOfServiceURL": "https://research-monitor.com/terms",
         "defaultPrompt": [
-          "Where does this idea sit, and which papers support or challenge it: using a gene interaction graph (pathway, GO or regulatory network) as a prior improves prediction of single-cell transcriptional responses to genetic or chemical perturbations not seen in training?",
+          "Which papers support or challenge this idea: a gene interaction graph as a prior improves prediction of unseen perturbations?",
           "What's new this week in single-cell foundation models and perturbation prediction?",
           "I work on CAR T cells in solid tumors. Show me this week's most relevant cancer cell therapy papers, each with what it found."
         ],
